@@ -1,29 +1,126 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Skills | My Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Skills | Chaya Devi</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #020b1d;
+    color: white;
+}
+
+header {
+    padding: 25px 8%;
+    border-bottom: 1px solid #168bff;
+}
+
+a { text-decoration: none; }
+
+header a { color: #42a5ff; }
+
+main {
+    max-width: 1000px;
+    margin: 55px auto;
+    padding: 25px;
+}
+
+h1 { color: #35a3ff; font-size: 40px; }
+
+.intro {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #0a1b35;
+    border: 1px solid #174a7c;
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #168bff;
+    transform: translateY(-5px);
+}
+
+.card h2 { color: #42a5ff; }
+
+.card p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+.card a { color: #42a5ff; }
+
+</style>
 </head>
+
 <body>
 
-    <h1>My Technical Skills</h1>
+<header>
+    <a href="index.html">← Back to Home</a>
+</header>
 
-    <h2>Programming</h2>
-    <ul>
-        <li><a href="java.html">Java</a></li>
-    </ul>
+<main>
 
-    <h2>Cloud Computing</h2>
-    <ul>
-        <li><a href="aws.html">AWS Cloud</a></li>
-    </ul>
+<h1>My Technical Skills</h1>
 
-    <h2>Other Technical Skills</h2>
-    <ul>
-        <li><a href="networking.html">Computer Networking</a></li>
-        <li><a href="iot.html">Internet of Things (IoT)</a></li>
-    </ul>
+<p class="intro">
+I am continuously developing my technical knowledge through
+learning, practical experience and project work.
+Explore my skills below.
+</p>
 
-    <a href="index.html">Back to Home</a>
+<div class="skills">
+
+<div class="card">
+<h2>Java Programming</h2>
+<p>Basic knowledge of Java programming and problem-solving.</p>
+<a href="java.html">Explore Skill →</a>
+</div>
+
+<div class="card">
+<h2>AWS Cloud</h2>
+<p>Learning cloud computing concepts and AWS technologies.</p>
+<a href="aws.html">Explore Skill →</a>
+</div>
+
+<div class="card">
+<h2>Internet of Things</h2>
+<p>Basic knowledge of IoT and microcontroller-based projects.</p>
+<a href="iot.html">Explore Skill →</a>
+</div>
+
+<div class="card">
+<h2>Web Development</h2>
+<p>Exploring website development and web technologies.</p>
+<a href="web-development.html">Explore Skill →</a>
+</div>
+
+<div class="card">
+<h2>Machine Learning</h2>
+<p>Completed a MATLAB learning path covering machine learning techniques.</p>
+<a href="matlab.html">Explore Skill →</a>
+</div>
+
+</div>
+
+</main>
 
 </body>
 </html>
