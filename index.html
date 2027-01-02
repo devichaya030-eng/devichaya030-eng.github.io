@@ -1,96 +1,114 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Personal Portfolio</title>
-
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f0f5ff;
-            color: #1e293b;
-        }
-
-        .container {
-            display: flex;
-            min-height: 100vh;
-            align-items: center;
-            justify-content: space-between;
-            padding: 50px;
-        }
-
-        .intro {
-            max-width: 600px;
-        }
-
-        h1 {
-            font-size: 42px;
-            color: #123b70;
-        }
-
-        .intro p {
-            font-size: 18px;
-            line-height: 1.7;
-        }
-
-        .menu {
-            display: flex;
-            flex-direction: column;
-            gap: 18px;
-        }
-
-        .menu a {
-            text-decoration: none;
-            background: #123b70;
-            color: white;
-            padding: 16px 30px;
-            text-align: center;
-            border-radius: 8px;
-            min-width: 180px;
-        }
-
-        .menu a:hover {
-            background: #2563eb;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chaya Devi L | Portfolio</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #020b1d;
+    color: white;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    border-bottom: 1px solid #174a7c;
+}
+.logo { color: #42a5ff; font-size: 23px; font-weight: bold; }
+nav a {
+    color: #dbeafe;
+    margin-left: 20px;
+    text-decoration: none;
+}
+nav a:hover { color: #42a5ff; }
+.hero {
+    max-width: 1050px;
+    margin: 100px auto;
+    padding: 25px;
+}
+.hero h1 { font-size: 48px; margin-bottom: 12px; }
+.hero h2 { color: #42a5ff; font-size: 25px; }
+.hero p {
+    max-width: 700px;
+    color: #cbd5e1;
+    line-height: 1.9;
+    font-size: 17px;
+}
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+.buttons a {
+    padding: 13px 22px;
+    border: 1px solid #168bff;
+    border-radius: 7px;
+    color: #42a5ff;
+    text-decoration: none;
+}
+.buttons a:hover {
+    background: #168bff;
+    color: white;
+}
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #174a7c;
+    color: #94a3b8;
+}
+@media(max-width:700px) {
+    header { flex-direction: column; gap: 18px; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    nav a { margin: 0; }
+    .hero { margin: 55px auto; }
+    .hero h1 { font-size: 36px; }
+}
+</style>
 </head>
-
 <body>
 
-    <div class="container">
+<header>
+<div class="logo">CHAYA DEVI</div>
+<nav>
+<a href="about.html">About Me</a>
+<a href="skills.html">Skills</a>
+<a href="projects.html">Projects</a>
+<a href="internships.html">Internships</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
 
-        <div class="intro">
-            <h1>Welcome to My Portfolio</h1>
+<section class="hero">
+<p>WELCOME TO MY PORTFOLIO</p>
+<h1>Hi, I'm Chaya Devi L</h1>
+<h2>Aspiring Software Developer | Cloud Computing Enthusiast</h2>
 
-            <h2>Hello! I'm an ECE Student</h2>
+<p>
+I am a third-year B.Tech student pursuing Electronics and Communication Engineering at Sri Manakula Vinayagar Engineering College.
+I am interested in software development, cloud computing and emerging technologies.
+I enjoy learning new technologies, developing my technical skills and exploring practical solutions through projects and internships.
+</p>
 
-            <p>
-                I am an Electronics and Communication Engineering
-                student interested in software development,
-                Java programming, AWS Cloud and emerging technologies.
-            </p>
+<div class="buttons">
+<a href="about.html">About Me</a>
+<a href="skills.html">Explore Skills</a>
+<a href="projects.html">My Projects</a>
+<a href="internships.html">Internships</a>
+<a href="contact.html">Contact Me</a>
+</div>
+</section>
 
-            <p>
-                Explore my portfolio to know about my skills,
-                projects, internships and professional profiles.
-            </p>
-        </div>
-
-        <div class="menu">
-
-            <a href="about.html">About Me</a>
-
-            <a href="skills.html">Skills</a>
-
-            <a href="projects.html">Projects</a>
-
-            <a href="internships.html">Internships</a>
-
-            <a href="contact.html">LinkedIn | GitHub | Resume</a>
-
-        </div>
-
-    </div>
+<footer>
+<p>© 2027 Chaya Devi L | Personal Portfolio</p>
+<p>Learning • Building • Growing</p>
+</footer>
 
 </body>
 </html>
