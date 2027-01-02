@@ -5,110 +5,155 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Chaya Devi L | Portfolio</title>
+
 <style>
-* { box-sizing: border-box; }
-body {
+* {
+    box-sizing: border-box;
     margin: 0;
+    padding: 0;
+}
+
+body {
     font-family: Arial, sans-serif;
     background: #020b1d;
     color: white;
-}
-header {
+    min-height: 100vh;
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 22px 8%;
-    border-bottom: 1px solid #174a7c;
 }
-.logo { color: #42a5ff; font-size: 23px; font-weight: bold; }
-nav a {
-    color: #dbeafe;
-    margin-left: 20px;
-    text-decoration: none;
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #07162d;
+    border-right: 1px solid #168bff;
+    padding: 40px 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
 }
-nav a:hover { color: #42a5ff; }
-.hero {
-    max-width: 1050px;
-    margin: 100px auto;
-    padding: 25px;
-}
-.hero h1 { font-size: 48px; margin-bottom: 12px; }
-.hero h2 { color: #42a5ff; font-size: 25px; }
-.hero p {
-    max-width: 700px;
-    color: #cbd5e1;
-    line-height: 1.9;
-    font-size: 17px;
-}
-.buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 35px;
-}
-.buttons a {
-    padding: 13px 22px;
-    border: 1px solid #168bff;
-    border-radius: 7px;
+
+.logo {
     color: #42a5ff;
-    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 55px;
 }
-.buttons a:hover {
+
+.sidebar a {
+    display: block;
+    padding: 16px;
+    margin-bottom: 15px;
+    border: 1px solid #174a7c;
+    border-radius: 8px;
+    color: #dbeafe;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
     background: #168bff;
     color: white;
 }
+
+.content {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    padding: 100px 8%;
+}
+
+.welcome {
+    color: #42a5ff;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 18px;
+}
+
+h2 {
+    color: #42a5ff;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.description {
+    max-width: 700px;
+    color: #cbd5e1;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
 footer {
-    text-align: center;
-    padding: 25px;
-    border-top: 1px solid #174a7c;
+    margin-top: 65px;
     color: #94a3b8;
 }
-@media(max-width:700px) {
-    header { flex-direction: column; gap: 18px; }
-    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
-    nav a { margin: 0; }
-    .hero { margin: 55px auto; }
-    .hero h1 { font-size: 36px; }
+
+@media(max-width: 700px) {
+    body {
+        display: block;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .logo {
+        margin-bottom: 25px;
+    }
+
+    .content {
+        margin-left: 0;
+        width: 100%;
+        padding: 50px 25px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
 }
 </style>
 </head>
+
 <body>
 
-<header>
+<aside class="sidebar">
+
 <div class="logo">CHAYA DEVI</div>
-<nav>
+
 <a href="about.html">About Me</a>
 <a href="skills.html">Skills</a>
 <a href="projects.html">Projects</a>
 <a href="internships.html">Internships</a>
 <a href="contact.html">Contact</a>
-</nav>
-</header>
 
-<section class="hero">
-<p>WELCOME TO MY PORTFOLIO</p>
+</aside>
+
+<main class="content">
+
+<p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
 <h1>Hi, I'm Chaya Devi L</h1>
+
 <h2>Aspiring Software Developer | Cloud Computing Enthusiast</h2>
 
-<p>
+<p class="description">
 I am a third-year B.Tech student pursuing Electronics and Communication Engineering at Sri Manakula Vinayagar Engineering College.
-I am interested in software development, cloud computing and emerging technologies.
-I enjoy learning new technologies, developing my technical skills and exploring practical solutions through projects and internships.
+
+I am interested in software development, cloud computing and emerging technologies. I enjoy learning new technologies, developing my technical skills and exploring practical solutions through projects and internships.
+
+I believe in continuous learning, practical experience and improving my technical abilities step by step.
 </p>
 
-<div class="buttons">
-<a href="about.html">About Me</a>
-<a href="skills.html">Explore Skills</a>
-<a href="projects.html">My Projects</a>
-<a href="internships.html">Internships</a>
-<a href="contact.html">Contact Me</a>
-</div>
-</section>
-
 <footer>
-<p>© 2027 Chaya Devi L | Personal Portfolio</p>
-<p>Learning • Building • Growing</p>
+<p>© 2027 Chaya Devi L | Learning • Building • Growing</p>
 </footer>
+
+</main>
 
 </body>
 </html>
