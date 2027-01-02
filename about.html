@@ -2,135 +2,199 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me | Chaya Devi</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chaya Devi L | Portfolio</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #020b1d;
-            color: #ffffff;
-        }
+body {
+    font-family: Arial, sans-serif;
+    color: #f1f5ff;
+    min-height: 100vh;
+    display: flex;
+    background:
+        radial-gradient(ellipse at 75% 25%, rgba(35, 91, 190, 0.28), transparent 45%),
+        radial-gradient(ellipse at 25% 85%, rgba(105, 45, 180, 0.17), transparent 42%),
+        linear-gradient(135deg, #050816, #0a1530 55%, #080d20);
+}
 
-        header {
-            padding: 25px 8%;
-            border-bottom: 1px solid #168bff;
-        }
+/* LEFT SIDEBAR */
+.sidebar {
+    width: 255px;
+    min-height: 100vh;
+    background: rgba(9, 18, 43, 0.78);
+    backdrop-filter: blur(18px);
+    border-right: 1px solid rgba(95, 155, 255, 0.22);
+    padding: 42px 22px;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
 
-        header a {
-            color: #42a5ff;
-            text-decoration: none;
-        }
+.logo {
+    color: #70b7ff;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 65px;
+    letter-spacing: 2px;
+}
 
-        .content {
-            max-width: 950px;
-            margin: 60px auto;
-            padding: 35px;
-        }
+.sidebar a {
+    display: block;
+    padding: 17px;
+    margin-bottom: 17px;
+    border: 1px solid rgba(115, 165, 255, 0.15);
+    border-radius: 10px;
+    color: #d8e5ff;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.035);
+    transition: 0.3s;
+}
 
-        h1 {
-            color: #35a3ff;
-            font-size: 42px;
-        }
+.sidebar a:hover {
+    background: linear-gradient(100deg, #1765d8, #6449bd);
+    color: white;
+    border-color: #70b7ff;
+    transform: translateX(5px);
+    box-shadow: 0 5px 25px rgba(40, 115, 255, 0.22);
+}
 
-        h2 {
-            color: #42a5ff;
-            margin-top: 35px;
-        }
+/* MAIN CONTENT */
+.content {
+    margin-left: 255px;
+    width: calc(100% - 255px);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 9%;
+    position: relative;
+    overflow: hidden;
+}
 
-        p {
-            color: #d0d9e8;
-            font-size: 17px;
-            line-height: 1.9;
-        }
+.content::before {
+    content: "";
+    position: absolute;
+    width: 360px;
+    height: 360px;
+    background: rgba(35, 130, 255, 0.12);
+    filter: blur(100px);
+    border-radius: 50%;
+    right: 8%;
+    top: 12%;
+    pointer-events: none;
+}
 
-        .info {
-            background: #0a1b35;
-            border-left: 4px solid #168bff;
-            padding: 20px;
-            border-radius: 8px;
-            margin-top: 25px;
-        }
+.hero {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+    background: rgba(12, 26, 56, 0.45);
+    border: 1px solid rgba(119, 166, 255, 0.16);
+    border-radius: 22px;
+    padding: 55px;
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.2);
+}
 
-        .back {
-            display: inline-block;
-            margin-top: 30px;
-            padding: 12px 22px;
-            border: 1px solid #168bff;
-            border-radius: 8px;
-            color: white;
-            text-decoration: none;
-        }
+.welcome {
+    color: #76baff;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 24px;
+}
 
-        .back:hover {
-            background: #087cf5;
-        }
-    </style>
+h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #7abaff;
+    font-size: 25px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.description {
+    color: #c1cde4;
+    font-size: 16px;
+    line-height: 2;
+}
+
+footer {
+    position: relative;
+    z-index: 1;
+    margin-top: 45px;
+    color: #8395b5;
+    font-size: 13px;
+}
+
+@media(max-width: 700px) {
+    body { display: block; }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .logo { margin-bottom: 30px; }
+
+    .content {
+        margin-left: 0;
+        width: 100%;
+        padding: 40px 20px;
+    }
+
+    .hero { padding: 30px 22px; }
+
+    h1 { font-size: 36px; }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <a href="index.html">← Back to Home</a>
-    </header>
+<aside class="sidebar">
+<div class="logo">CHAYA DEVI</div>
 
-    <main class="content">
+<a href="about.html">About Me</a>
+<a href="skills.html">Skills</a>
+<a href="projects.html">Projects</a>
+<a href="internships.html">Internships</a>
+<a href="contact.html">Contact</a>
+</aside>
 
-        <h1>About Me</h1>
+<main class="content">
 
-        <p>
-            Hello! I am <strong>Chaya Devi L</strong>, a third-year
-            B.Tech student pursuing Electronics and Communication
-            Engineering at Sri Manakula Vinayagar Engineering College.
-        </p>
+<section class="hero">
+<p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-        <p>
-            I am interested in software development and cloud computing.
-            I have basic knowledge of Java programming and Internet of
-            Things (IoT), along with exposure to AWS Cloud and web
-            development.
-        </p>
+<h1>Hi, I'm Chaya Devi L</h1>
 
-        <p>
-            I enjoy learning new technologies, exploring practical
-            applications and developing my technical knowledge through
-            projects, internships and continuous learning.
-        </p>
+<h2>Aspiring Software Developer | Cloud Computing Enthusiast</h2>
 
-        <p>
-            I have also explored machine learning techniques using
-            MATLAB and gained exposure to AWS Cloud Technologies
-            through an internship.
-        </p>
+<p class="description">
+I am a third-year B.Tech student pursuing Electronics and Communication Engineering at Sri Manakula Vinayagar Engineering College.
 
-        <div class="info">
-            <h2>Education</h2>
-            <p>
-                B.Tech – Electronics and Communication Engineering<br>
-                Sri Manakula Vinayagar Engineering College<br>
-                Third Year – Sixth Semester
-            </p>
-        </div>
+I am interested in software development, cloud computing and emerging technologies. I enjoy learning new technologies, developing my technical skills and exploring practical solutions through projects and internships.
 
-        <h2>Career Objective</h2>
+I believe in continuous learning, practical experience and improving my technical abilities step by step.
+</p>
+</section>
 
-        <p>
-            My goal is to begin my career in the IT industry, with
-            opportunities in software development and cloud computing.
-            I aim to apply my technical knowledge, gain practical
-            experience, build useful solutions and continuously grow
-            as a technology professional.
-        </p>
+<footer>
+© 2027 Chaya Devi L | Learning • Building • Growing
+</footer>
 
-        <a class="back" href="index.html">Back to Home</a>
-
-    </main>
+</main>
 
 </body>
 </html>
